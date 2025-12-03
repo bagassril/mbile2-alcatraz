@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alctraz</title>
+    <link rel="stylesheet" href="css/st.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="assets/bgs.jpeg" alt="Logo UT" class="logo">
+                <h1>Alctraz</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting"></span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+            </ul>
+        </nav>
+
+         <div class="container">
+
+        <!-- LEFT — PRODUCT IMAGE -->
+        <div class="product-image">
+            <img src="assets/snbu.webp" alt="Leather Jacket">
+        </div>
+
+        <!-- RIGHT — PRODUCT DETAILS -->
+        <div class="product-details">
+
+            <span class="in-stock">In Stock</span>
+            <h1 class="title">Black United</h1>
+            <h2 class="price">Rp 250.000</h2>
+
+            <div class="section">
+                <label>Size</label>
+                <div class="sizes">
+                    <button class="size-btn">S</button>
+                    <button class="size-btn active">M</button>
+                    <button class="size-btn">L</button>
+                    <button class="size-btn">XL</button>
+                </div>
+            </div>
+
+
+            <div class="section">
+                <label>Quantity</label>
+                <div class="qty-control">
+                    <button id="minus">–</button>
+                    <span id="qty">1</span>
+                    <button id="plus">+</button>
+                </div>
+            </div>
+
+                        <p><strong>TrackTop Berbahan 100% Dari Bahan Premium Terbuat Dari Bahan Parasut Dan Baju Ini Tahan</strong></p>
+
+            <button class="add-to-cart">Add to Cart</button>
+            <button class="buy-now">Buy It Now</button>
+
+        </div>
+    </div>
+        <script src="script.js"></script>
+        <script src="s.js"></script>
+</body>
+</html>
